@@ -11,6 +11,7 @@
 * Fill the wiki with research links
 * Assess & test electronic prototyping tools
 * Order dev kits & switches
+* Create README
 
 #### Alex
 
