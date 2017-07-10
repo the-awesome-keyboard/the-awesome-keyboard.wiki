@@ -2,4 +2,4 @@
 
 ## Boards
 
-* Micro Blend (BLE) 
+* [Micro Blend (BLE)](Blend-Micro) 
