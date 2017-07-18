@@ -7,7 +7,7 @@ Arduino micro board (Atmel ATmega32U4) with BLE chip integrated (Nordic nRF8001)
 
 ## Pins
 
-![](https://static1.squarespace.com/static/5039e08be4b00cf0e8cf88cd/t/53b51493e4b0a7d35c281ecd/1404376217378/?format=250w)
+![](https://static1.squarespace.com/static/5039e08be4b00cf0e8cf88cd/t/53b51493e4b0a7d35c281ecd/1404376217378/?format=300w)
 
 | Pin number    | Function      |
 | ------------- | ------------- |
