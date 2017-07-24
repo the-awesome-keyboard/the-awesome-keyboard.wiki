@@ -9,6 +9,9 @@ https://learn.sparkfun.com/tutorials/i2c
 http://tronixstuff.com/2011/11/23/using-an-attiny-as-an-arduino/
 
 ### ATtiny20
+
+8 + 4 pins I/O - 2 pins for TWI(I2C) = **10 pins for I/O**
+
 http://www.atmel.com/images/atmel-8235-8-bit-avr-microcontroller-attiny20_datasheet.pdf
 
 ### ATtiny25/45/85
