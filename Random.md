@@ -27,3 +27,7 @@ https://balau82.wordpress.com/2011/03/29/programming-arduino-uno-in-pure-c/
 ### OS X
 
 http://www.meoworkshop.org/how-to-avr-with-osx/
+
+## Other projects
+
+http://yager.io/keyboard/keyboard.html
