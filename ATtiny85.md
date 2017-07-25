@@ -10,7 +10,7 @@ Atmel ATtiny85.
 
 ## Pins
 
-![](http://4.bp.blogspot.com/-QAeiWv5W5Do/Us7cdjI4gqI/AAAAAAAAAtI/eJ-EGJAoAy0/s1600/ATTiny85+Datasheet+Pinout.JPG)
+![](https://32414320wji53mwwch1u68ce-wpengine.netdna-ssl.com/wp-content/uploads/2011/05/Attiny-Master.gif)
 
 ## Documentation
 
