@@ -23,3 +23,7 @@ Atmel ATtiny85.
 
 http://www.atmel.com/Images/Atmel-2586-AVR-8-bit-Microcontroller-ATtiny25-ATtiny45-ATtiny85_Datasheet.pdf
 
+## Tutorials
+
+http://tronixstuff.com/2011/11/23/using-an-attiny-as-an-arduino/
+
