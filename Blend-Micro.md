@@ -13,11 +13,11 @@ Arduino micro board (Atmel ATmega32U4) with BLE chip integrated (Nordic nRF8001)
 | ------------- | ------------- |
 | 0 | Digital I/O or Serial RX |
 | 1 | Digital I/O or Serial TX |
-| 2 | Digital I/O or I2C SDA |
-| 3	| Digital I/O or PWM or I2C SCL |
-| 4	| Reserved for nRF8001 Reset (Active Low) |
-| 5	| Digital I/O or PWM |
-| 6	| Reserved for nRF8001 REQN |
+| **2** | Digital I/O or **I2C SDA** |
+| **3**	| Digital I/O or PWM or **I2C SCL** |
+| 4 | Reserved for nRF8001 Reset (Active Low) |
+| 5 | Digital I/O or PWM |
+| 6 | Reserved for nRF8001 REQN |
 | 7 | Reserved for nRF8001 RDYN (Interrupt) |
 | 8 | Digital I/O or Analog Input (A8) |
 | 9 | Digital I/O or PWM or Analog Input (A9) |
