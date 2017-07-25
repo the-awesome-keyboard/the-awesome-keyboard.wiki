@@ -5,6 +5,13 @@ Arduino micro board (Atmel ATmega32U4) with BLE chip integrated (Nordic nRF8001)
 * Operating Voltage: 3.3V
 * Input Voltage: 5V (USB), 3.3-12V (VIN)
 
+## I2C
+
+| Pin number    | Function      |
+| ------------- | ------------- |
+| 2 | SDA |
+| 3 | SCL |
+
 ## Pins
 
 ![](https://static1.squarespace.com/static/5039e08be4b00cf0e8cf88cd/t/53b51493e4b0a7d35c281ecd/1404376217378/?format=300w)
@@ -13,8 +20,8 @@ Arduino micro board (Atmel ATmega32U4) with BLE chip integrated (Nordic nRF8001)
 | ------------- | ------------- |
 | 0 | Digital I/O or Serial RX |
 | 1 | Digital I/O or Serial TX |
-| **2** | Digital I/O or **I2C SDA** |
-| **3**	| Digital I/O or PWM or **I2C SCL** |
+| 2 | Digital I/O or I2C SDA |
+| 3 | Digital I/O or PWM or I2C SCL |
 | 4 | Reserved for nRF8001 Reset (Active Low) |
 | 5 | Digital I/O or PWM |
 | 6 | Reserved for nRF8001 REQN |
