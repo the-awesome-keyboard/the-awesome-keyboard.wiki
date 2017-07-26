@@ -15,6 +15,8 @@ Atmel ATtiny85.
 | 5 | SDA |
 | 7 | SCL |
 
+TinyWireS lib: https://github.com/rambo/TinyWire
+
 ## Pins
 
 ![](https://32414320wji53mwwch1u68ce-wpengine.netdna-ssl.com/wp-content/uploads/2011/05/Attiny-Master.gif)
