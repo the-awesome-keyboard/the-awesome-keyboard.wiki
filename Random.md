@@ -15,10 +15,16 @@ http://tronixstuff.com/2011/11/23/using-an-attiny-as-an-arduino/
 http://www.atmel.com/images/atmel-8235-8-bit-avr-microcontroller-attiny20_datasheet.pdf
 
 ### ATtiny25/45/85
+
+6 pins I/O - 2 pins for TWI(I2C) = **4 pins for I/O**
+
 http://www.atmel.com/Images/Atmel-2586-AVR-8-bit-Microcontroller-ATtiny25-ATtiny45-ATtiny85_Datasheet.pdf
 
 ### ATtiny48/88
 http://www.atmel.com/Images/doc8008.pdf
+
+### ATtiny87/167
+http://www.atmel.com/Images/Atmel-8265-8-bit-AVR-Microcontroller-tinyAVR-ATtiny87-ATtiny167_datasheet.pdf
 
 ### Boards
 
