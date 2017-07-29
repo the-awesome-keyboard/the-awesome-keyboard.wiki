@@ -43,6 +43,10 @@ http://www.meoworkshop.org/how-to-avr-with-osx/
 http://dangerousprototypes.com/docs/Bus_Pirate_v3.6
 https://blog.zencoffee.org/2011/07/bus-pirate-as-icsp-programmer/
 
+## PCB
+
+https://www.seeedstudio.com/fusion_pcb.html
+
 ## Other projects
 
 http://yager.io/keyboard/keyboard.html
