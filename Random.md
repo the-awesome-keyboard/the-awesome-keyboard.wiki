@@ -38,13 +38,9 @@ https://balau82.wordpress.com/2011/03/29/programming-arduino-uno-in-pure-c/
 
 http://www.meoworkshop.org/how-to-avr-with-osx/
 
-### Bus Pirate
-
-http://dangerousprototypes.com/docs/Bus_Pirate_v3.6
-https://blog.zencoffee.org/2011/07/bus-pirate-as-icsp-programmer/
-
 ## PCB
 
+https://www.build-electronic-circuits.com/pcb-design/
 https://www.seeedstudio.com/fusion_pcb.html
 
 ## Other projects
