@@ -6,6 +6,10 @@ The Bus Pirate is an open source hacker multi-tool that talks to electronic stuf
 
 ![](http://dangerousprototypes.com/docs/images/thumb/d/d3/Buspiratev36.jpg/600px-Buspiratev36.jpg)
 
+## Tutorials
+
+https://blog.zencoffee.org/2011/07/bus-pirate-as-icsp-programmer/
+
 ## Documentation
 
 http://dangerousprototypes.com/docs/Bus_Pirate
