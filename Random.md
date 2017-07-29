@@ -40,6 +40,7 @@ http://www.atmel.com/Images/doc8008.pdf
 ### OS X
 
 * http://www.meoworkshop.org/how-to-avr-with-osx/
+* http://www.bot-thoughts.com/2008/02/avr-programming-on-mac.html
 
 ## PCB
 
