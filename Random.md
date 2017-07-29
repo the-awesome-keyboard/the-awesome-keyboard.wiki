@@ -47,6 +47,10 @@ http://www.atmel.com/Images/doc8008.pdf
 * https://www.build-electronic-circuits.com/pcb-design/
 * https://www.seeedstudio.com/fusion_pcb.html
 
+## Boards
+
+* https://www.tindie.com/stores/bot_thoughts/
+
 ## Other projects
 
 * http://yager.io/keyboard/keyboard.html
