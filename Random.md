@@ -1,8 +1,10 @@
 # Random
 
-## I2C
+## I2C/TWI
 
 https://learn.sparkfun.com/tutorials/i2c
+
+TWI with ATtiny441/841: http://www.technoblogy.com/show?1G29
 
 ## uControllers
 
