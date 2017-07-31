@@ -40,6 +40,12 @@ TWI hardware (slave)
 * http://www.atmel.com/Images/Atmel-8495-8-bit-AVR-Microcontrollers-ATtiny441-ATtiny841_Datasheet.pdf
 * http://www.technoblogy.com/show?1G29
 
+### ATtiny828
+
+TWI hardware (slave)
+
+* http://www.atmel.com/Images/doc8371.pdf
+
 ## AVR programming
 
 * https://balau82.wordpress.com/2011/03/29/programming-arduino-uno-in-pure-c/
