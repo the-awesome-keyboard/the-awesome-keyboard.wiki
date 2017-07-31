@@ -4,8 +4,6 @@
 
 https://learn.sparkfun.com/tutorials/i2c
 
-TWI with ATtiny441/841: http://www.technoblogy.com/show?1G29
-
 ## uControllers
 
 http://tronixstuff.com/2011/11/23/using-an-attiny-as-an-arduino/
@@ -14,7 +12,9 @@ http://tronixstuff.com/2011/11/23/using-an-attiny-as-an-arduino/
 
 8 + 4 pins I/O - 2 pins for TWI(I2C) = **10 pins for I/O**
 
-http://www.atmel.com/images/atmel-8235-8-bit-avr-microcontroller-attiny20_datasheet.pdf
+TWI hardware (slave)
+
+* http://www.atmel.com/images/atmel-8235-8-bit-avr-microcontroller-attiny20_datasheet.pdf
 
 ### ATtiny25/45/85
 
@@ -32,6 +32,13 @@ http://www.atmel.com/Images/doc8008.pdf
 
 * http://www.atmel.com/Images/Atmel-8265-8-bit-AVR-Microcontroller-tinyAVR-ATtiny87-ATtiny167_datasheet.pdf
 * https://fr.aliexpress.com/item/ATtiny167-Digispark-compatible-developing-board-ATtiny-167-MicroUSB/32790443726.html?ws_ab_test=searchweb0_0,searchweb201602_2_10152_10065_10151_10068_10305_10304_10307_10306_10137_10060_10302_10155_10154_10056_10055_10054_10059_100031_10099_10103_10102_10052_10053_10142_10107_10050_10051_10084_10083_10119_10080_10082_10081_10177_10110_10111_10112_10113_10114_10310_10312_10184_10078_10079_10210_10073_10120,searchweb201603_1,ppcSwitch_5&btsid=79929c22-8a2d-4749-b82b-a76feccdce61&algo_expid=35190e4c-b0df-4b1f-a629-9e56d8933911-24&algo_pvid=35190e4c-b0df-4b1f-a629-9e56d8933911
+
+### ATtiny441/841
+
+TWI hardware (slave)
+
+* http://www.atmel.com/Images/Atmel-8495-8-bit-AVR-Microcontrollers-ATtiny441-ATtiny841_Datasheet.pdf
+* http://www.technoblogy.com/show?1G29
 
 ## AVR programming
 
