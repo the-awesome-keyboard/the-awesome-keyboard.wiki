@@ -57,6 +57,11 @@ TWI hardware (slave)
 * http://www.meoworkshop.org/how-to-avr-with-osx/
 * http://www.bot-thoughts.com/2008/02/avr-programming-on-mac.html
 
+## Arduino IDEs (plugins)
+
+* http://platformio.org/platformio-ide
+* https://github.com/arons/ArduinoDevel/wiki
+
 ## PCB
 
 * https://www.build-electronic-circuits.com/pcb-design/
