@@ -2,11 +2,14 @@
 
 ## I2C/TWI
 
-https://learn.sparkfun.com/tutorials/i2c
+* https://learn.sparkfun.com/tutorials/i2c
+* http://www.technoblogy.com/show?1G29
 
 ## uControllers
 
-http://tronixstuff.com/2011/11/23/using-an-attiny-as-an-arduino/
+* http://tronixstuff.com/2011/11/23/using-an-attiny-as-an-arduino/
+* http://www.technoblogy.com/show?RPY
+* http://www.technoblogy.com/show?P6U
 
 ### ATtiny20
 
