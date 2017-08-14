@@ -69,6 +69,7 @@ TWI hardware (slave)
 
 * https://www.build-electronic-circuits.com/pcb-design/
 * https://www.seeedstudio.com/fusion_pcb.html
+* https://www.digikey.com/en/articles/techzone/2012/apr/protecting-inputs-in-digital-electronics
 
 ## Boards
 
